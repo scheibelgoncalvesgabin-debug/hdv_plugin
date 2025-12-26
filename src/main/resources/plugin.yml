@@ -1,0 +1,30 @@
+name: AuctionHouse
+version: 1.0
+main: fr.votreserveur.auctionhouse.AuctionHousePlugin
+api-version: 1.21
+depend: [Vault]
+softdepend: [Essentials]
+author: VotreNom
+description: Hôtel des ventes ultra stylé avec système économique complet
+
+commands:
+  ah:
+    description: Ouvre l'hôtel des ventes
+    usage: |
+      /<command> - Ouvrir le menu
+      /<command> sell <prix> - Vendre l'objet en main
+    aliases: [auctionhouse, hdv, hv, hotel, ventes]
+
+permissions:
+  auctionhouse.use:
+    description: Utiliser l'hôtel des ventes
+    default: true
+  auctionhouse.sell:
+    description: Vendre des objets
+    default: true
+  auctionhouse.buy:
+    description: Acheter des objets
+    default: true
+  auctionhouse.admin:
+    description: Commandes administrateur
+    default: op
